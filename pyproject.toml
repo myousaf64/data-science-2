@@ -5,7 +5,7 @@ description = "Piscine Data Science module 02: the role of the data analyst."
 requires-python = ">=3.11"
 dependencies = [
     "pandas>=2.2",
-    "matplotlib>=3.9",
+    "matplotlib>=3.10",
     "seaborn>=0.13",
     "scikit-learn>=1.5",
     "sqlalchemy>=2.0",
